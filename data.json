@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "120th House Freshman Tracker",
-  "status_as_of": "2026-11-23",
+  "status_as_of": "2026-12-01",
   "maintainer": "Soren Dayton, Foundation for American Innovation",
   "contact": "soren@thefai.org",
   "url": "https://sorendayton.github.io/house-freshman-tracker/",
@@ -10,12 +10,16 @@
  },
  "changelog": [
   {
-   "d": "2026-11-23",
-   "t": "Correction to today's caucus update. Blue Dog Action's 11/17 \"full class\" list now counts as confirmation, so all 14 freshmen on it move from High to Confirmed for the Blue Dog Coalition: Ager, Barringer, Berman, Brooks, Cooke, Dembo, Forstag, Garcia, Johnson, Lacore, Laubacher, Mendoza, Mullock and Pulido."
+   "d": "2026-12-01",
+   "t": "Weekly caucus update. The Congressional Black Caucus welcomed 16 incoming House members and delegates on 11/24, and all 16 are now Confirmed: Allred, Avila Chevalier, Boafo, Clark, Ford, Gilbert, Haynes, Jefferson, Kiros, McKinney, Miller, Rabb, Sarauw, Smith, White and Womack. Fifteen had been predicted, either High or inferred from background; Avila Chevalier had not. The Progressive Caucus's 11/19 leadership release lists Democrat Koh (MA-6) as an incoming member, which confirms a tag the page had not predicted. The method section adds the CBC's size and notes that the Problem Solvers Caucus has announced no leaders or members for the 120th Congress."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "AP called TN-4 for Democrat Broderick on 11/24, eight days after Republican incumbent DesJarlais conceded; she won by just under 300 votes. The North Carolina State Board certified nearly all 2026 results on 11/24, including, by implication, NC-3 (Democrat Smith) and NC-5 (Democrat Hubbard). The MN-1 hand recount began 11/30 with Democrat Johnson 324 ahead of Republican incumbent Finstad; it should finish by 12/4, and the State Canvassing Board meets 12/8. MN-1 is now the only uncalled race; the LA-5 and LA-6 runoffs are 12/12."
   },
   {
    "d": "2026-11-23",
-   "t": "Weekly caucus update. The Progressive Caucus welcomed Democrat Valdez (NY-7) on X on 11/16, so her tag moves from High to Confirmed. Blue Dog Action, the coalition's political arm, named a class of 14 freshmen on 11/17. All 14 were already High and stay High, because the list does not come from the House caucus. Democrat Brooks (PA-7): his spokesperson says he will join the Blue Dogs, the Progressive Caucus and the Labor Caucus. Democrat Rabb (PA-3) was one of seven freshmen to vote against Jeffries's Speaker nomination in the caucus vote. Republican Ben Cline (VA-6) was elected Republican Study Committee chair for the 120th Congress on 11/18."
+   "t": "Weekly caucus update. The Progressive Caucus welcomed Democrat Valdez (NY-7) on X on 11/16, so her tag moves from High to Confirmed. Blue Dog Action, the coalition's political arm, named its \"full class\" of 14 freshmen on 11/17, and all 14 move from High to Confirmed for the Blue Dog Coalition: Ager, Barringer, Berman, Brooks, Cooke, Dembo, Forstag, Garcia, Johnson, Lacore, Laubacher, Mendoza, Mullock and Pulido. Democrat Brooks (PA-7): his spokesperson says he will join the Blue Dogs, the Progressive Caucus and the Labor Caucus. Democrat Rabb (PA-3) was one of seven freshmen to vote against Jeffries's Speaker nomination in the caucus vote. Republican Ben Cline (VA-6) was elected Republican Study Committee chair for the 120th Congress on 11/18."
   },
   {
    "d": "2026-11-23",
@@ -488,11 +492,15 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "DSA member; Justice Democrats endorsed"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background (Ethiopian-born)"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus (Ethiopian-born)"
-   ],
+   "ident": [],
    "note": "Age 29; platform includes Medicare for All, data-center moratorium."
   },
   {
@@ -804,11 +812,15 @@
      "c": "Blue Dog Coalition",
      "lvl": "L",
      "why": "Possible"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -922,8 +934,9 @@
    "cau": [
     {
      "c": "Congressional Black Caucus",
-     "lvl": "H",
-     "why": "CBC-eligible; Atlanta-area Democrat"
+     "lvl": "C",
+     "was": "H",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: CBC-eligible; Atlanta-area Democrat"
     },
     {
      "c": "New Democrat Coalition",
@@ -931,9 +944,7 @@
      "why": "No endorsement found either way"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -981,11 +992,15 @@
      "lvl": "C",
      "why": "Named among the 40 members-elect admitted to the coalition on 11/11 (New Democrat Coalition release, newdemocratcoalition.house.gov). Earlier basis: NewDem Action Fund endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -1039,8 +1054,9 @@
    "cau": [
     {
      "c": "Congressional Black Caucus",
-     "lvl": "H",
-     "why": "West Side Chicago; CBC-eligible"
+     "lvl": "C",
+     "was": "H",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: West Side Chicago; CBC-eligible"
     },
     {
      "c": "Congressional Progressive Caucus",
@@ -1048,9 +1064,7 @@
      "why": "Davis was CPC"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": "Nearly 20 years in the state House."
   },
   {
@@ -1101,7 +1115,7 @@
     {
      "c": "Congressional Progressive Caucus",
      "lvl": "C",
-     "why": "Introduced as one of the \"new Progressive Caucus members\" in the caucus's own X post (@USProgressives, 11/13; text captured from search results). Earlier basis: CPC PAC endorsed",
+     "why": "Introduced as one of the \"new Progressive Caucus members\" in the caucus's own X post (@USProgressives, 11/13; text captured from search results). Earlier basis: CPC PAC endorsed. Listed as an \"Incoming-CPC Member\" in the caucus's 11/19 leadership-elections release, which names him the freshman representative to the Steering and Policy Committee",
      "was": "H"
     }
    ],
@@ -1421,11 +1435,15 @@
      "lvl": "C",
      "why": "Named among the 40 members-elect admitted to the coalition on 11/11 (New Democrat Coalition release, newdemocratcoalition.house.gov). Earlier basis: NewDem Action Fund endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": "Age 32. A protégé of Steny Hoyer (D), his predecessor."
   },
   {
@@ -1453,6 +1471,11 @@
      "c": "New Democrat Coalition",
      "lvl": "M",
      "why": "Executive-branch pragmatist; no caucus endorsement found"
+    },
+    {
+     "c": "Congressional Progressive Caucus",
+     "lvl": "C",
+     "why": "Listed as an \"Incoming-CPC Member\" in the caucus's 11/19 leadership-elections release, which names him freshman class co-president (progressives.house.gov). Not previously predicted"
     }
    ],
    "ident": [],
@@ -1584,11 +1607,15 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "DSA member; Justice Democrats endorsed"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -1624,7 +1651,7 @@
     }
    ],
    "ident": [],
-   "note": "The State Canvassing Board certified results on 11/19 with Johnson ahead of Republican incumbent Brad Finstad by 324 votes (0.1%). Finstad requested the publicly funded recount the same day; county recounts begin between November 30 and December 3, and the board reconvenes December 8 at 2 p.m. (Minnesota Secretary of State; MPR News). Not called by AP."
+   "note": "The State Canvassing Board certified results on 11/19 with Johnson ahead of Republican incumbent Brad Finstad by 324 votes (0.1%), and Finstad requested the publicly funded recount. The hand recount of nearly 326,000 ballots across 21 counties began 11/30 and is expected to finish by Friday, 12/4; the State Canvassing Board meets 12/8 to confirm the result (FOX 9; KSTP). Not called by AP."
   },
   {
    "d": "MN-2",
@@ -2006,6 +2033,11 @@
      "lvl": "C",
      "why": "Introduced as one of the \"new Progressive Caucus members\" in the caucus's own X post (@USProgressives, 11/13; text captured from search results). Earlier basis: DSA member; Justice Democrats endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Not previously predicted"
     }
    ],
    "ident": [
@@ -2092,13 +2124,18 @@
      "c": "New Democrat Coalition",
      "lvl": "H",
      "why": "NewDem Action Fund endorsed. Not in the coalition's 11/11 class of 40 (his race had not been called by AP)."
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
    "ident": [
-    "Congressional Black Caucus",
     "Veterans caucuses"
    ],
-   "note": "AP called the race for Smith on 11/17 (AP via Yahoo News). Republican incumbent Greg Murphy had conceded on 11/11. Smith leads by 293 votes, 118,488 to 118,195, per the State Board (WRAL). State certification pending."
+   "note": "AP called the race for Smith on 11/17 (AP via Yahoo News). Republican incumbent Greg Murphy had conceded on 11/11. Smith won by 293 votes, 118,488 to 118,195, per the State Board. The State Board of Elections certified nearly every 2026 contest on 11/24; the only holdouts WRAL names are two state-level races, so this one is certified by implication (WRAL)."
   },
   {
    "d": "NC-5",
@@ -2126,7 +2163,7 @@
     }
    ],
    "ident": [],
-   "note": "AP called the race for Hubbard on 11/22 after a machine recount that did not change the outcome; Republican incumbent Virginia Foxx conceded by phone and in a statement the same day (WRAL; ABC News). His lead was about 330 votes (331 before the recount, per WHKY on 11/19); no source yet gives a final post-recount total. State Board certification pending."
+   "note": "AP called the race for Hubbard on 11/22 after a machine recount that did not change the outcome; Republican incumbent Virginia Foxx conceded by phone and in a statement the same day (WRAL; ABC News). His lead was about 330 votes (331 before the recount, per WHKY on 11/19); no source yet gives a final post-recount total. The State Board of Elections certified nearly every 2026 contest on 11/24; the only holdouts WRAL names are two state-level races, so this one is certified by implication (WRAL)."
   },
   {
    "d": "NC-6",
@@ -2145,8 +2182,9 @@
    "cau": [
     {
      "c": "Congressional Black Caucus",
-     "lvl": "H",
-     "why": "CBC-eligible"
+     "lvl": "C",
+     "was": "H",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: CBC-eligible"
     },
     {
      "c": "New Democrat Coalition",
@@ -2154,9 +2192,7 @@
      "why": "Mayoral pragmatist; no endorsement found"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -2258,13 +2294,12 @@
    "cau": [
     {
      "c": "Congressional Black Caucus",
-     "lvl": "H",
-     "why": "CBC-eligible"
+     "lvl": "C",
+     "was": "H",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: CBC-eligible"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -2434,11 +2469,15 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "DSA member; CPC PAC and Justice Democrats endorsed. The Center Square (11/18) reports he will join, citing no source"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": "One of seven freshmen who voted no when the Democratic Caucus voted internally on 11/18 to nominate Hakeem Jeffries (D) for Speaker; Jeffries won 251 to 11 (Bloomberg Government)."
   },
   {
@@ -2642,7 +2681,7 @@
     }
    ],
    "ident": [],
-   "note": "Republican incumbent Scott DesJarlais conceded on 11/16, in a statement and a Facebook post, after Davidson County counted provisional ballots; he said he finished \"a few hundred votes short\" (Tennessee Lookout). Broderick's margin is just under 300 votes (Local 3 News). AP had still not called the race as of 11/22 (Newsweek via Yahoo); state certification pending. Age 34."
+   "note": "AP called the race for Broderick on 11/24 at 11:12 a.m. CT (Fox 17). Republican incumbent Scott DesJarlais had conceded on 11/16, in a statement and a Facebook post, after Davidson County counted provisional ballots. Broderick won by just under 300 votes, 48.87% to 48.73%, per the Tennessee Secretary of State (Local 3 News, 11/17). State certification not yet confirmed. Age 34."
   },
   {
    "d": "TN-5",
@@ -3033,11 +3072,15 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "Justice Democrats endorsed"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -3085,11 +3128,15 @@
      "c": "New Democrat Coalition",
      "lvl": "H",
      "why": "Prior NDC member. Not in the coalition's 11/11 class of 40 (Allred is a former member)."
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": "Returning former member; beat Rep. Julie Johnson (D) in the primary."
   },
   {
@@ -3419,11 +3466,15 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "CPC PAC endorsed (05/05)"
+    },
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Black Caucus"
-   ],
+   "ident": [],
    "note": "Nonvoting delegate."
   },
   {
@@ -3442,9 +3493,15 @@
    "leg": "Legislature of the Virgin Islands 2017–23 (St. Thomas–St. John; served as independent)",
    "comm": "Not captured",
    "other": "Educator; 2022 lieutenant-governor candidate",
-   "cau": [],
+   "cau": [
+    {
+     "c": "Congressional Black Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Named among the incoming members the CBC welcomed on 11/24 (CBC release, cbc.house.gov, \"Congressional Black Caucus Welcomes Largest Incoming Class in History\"). Earlier basis: inferred from background"
+    }
+   ],
    "ident": [
-    "Congressional Black Caucus",
     "Congressional Equality Caucus"
    ],
    "note": "Nonvoting delegate."
