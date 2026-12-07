@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "120th House Freshman Tracker",
-  "status_as_of": "2026-12-01",
+  "status_as_of": "2026-12-07",
   "maintainer": "Soren Dayton, Foundation for American Innovation",
   "contact": "soren@thefai.org",
   "url": "https://sorendayton.github.io/house-freshman-tracker/",
@@ -9,6 +9,14 @@
   "row_count": 116
  },
  "changelog": [
+  {
+   "d": "2026-12-07",
+   "t": "AP called MN-1 for Democrat Johnson on 12/3 after the hand recount, which left him 317 votes ahead of Republican incumbent Finstad (163,154 to 162,837). The State Canvassing Board meets 12/8 to rule on 152 challenged ballots and certify; Finstad has not conceded. Every general-election race on the page is now called; only the LA-5 and LA-6 runoffs on 12/12 remain open."
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Weekly caucus update (all Democrats unless noted). The Hispanic Caucus elected its 120th-Congress leaders on 12/1, with Soto as chair; two freshmen won posts, so Gonzales-Torres (CA-34, Vice Chair of Diversity and Inclusion) and Rutinel (CO-8, Freshman Representative) are now Confirmed. Six freshmen named as Members-elect by CHC BOLD PAC on 11/17 get a High Hispanic Caucus tag: Mendoza, Powell, Pulido, Johnny Garcia, Benitez-Thompson and Patty García. Ojeda (NC-9), named only as a BOLD PAC winner, gets Medium. Pan (CA-6) is CAPAC's freshman representative and Boafo (MD-5) the New Democrats' freshman leadership representative. New leaders for the Black Caucus (Carter), CAPAC (Meng, re-elected), the New Democrats (Budzinski; now 143 members and 41 freshmen) and the Blue Dogs (co-chairs re-elected) are in the method section, along with the Freedom Caucus's pending chair race (Republican)."
+  },
   {
    "d": "2026-12-01",
    "t": "Weekly caucus update. The Congressional Black Caucus welcomed 16 incoming House members and delegates on 11/24, and all 16 are now Confirmed: Allred, Avila Chevalier, Boafo, Clark, Ford, Gilbert, Haynes, Jefferson, Kiros, McKinney, Miller, Rabb, Sarauw, Smith, White and Womack. Fifteen had been predicted, either High or inferred from background; Avila Chevalier had not. The Progressive Caucus's 11/19 leadership release lists Democrat Koh (MA-6) as an incoming member, which confirms a tag the page had not predicted. The method section adds the CBC's size and notes that the Problem Solvers Caucus has announced no leaders or members for the 120th Congress."
@@ -208,10 +216,14 @@
      "lvl": "C",
      "why": "Named in Blue Dog Action's \"full class\" of 14 freshmen (Blue Dog Bark newsletter, 11/17). Blue Dog Action is the coalition's political arm. Earlier basis: Blue Dog PAC lists as a Blue Dog-backed winner (\"22 Blue Dogs and Counting,\" 11/04)",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named her among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
    "ident": [
-    "Congressional Hispanic Caucus",
     "For Country / Veterans caucuses"
    ],
    "note": ""
@@ -306,7 +318,7 @@
     }
    ],
    "ident": [],
-   "note": ""
+   "note": "Elected CAPAC Freshman Representative on 12/3 (CAPAC)."
   },
   {
    "d": "CA-11",
@@ -413,12 +425,16 @@
      "c": "Congressional Progressive Caucus",
      "lvl": "H",
      "why": "DSA member; Justice Democrats endorsed"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Elected the caucus's Vice Chair of Diversity and Inclusion on 12/1 (America's Voice, 12/2; WATD Congressional Bulletin). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
-   "note": "One of five DSA members elected."
+   "ident": [],
+   "note": "One of five DSA members elected. Holds a Hispanic Caucus leadership post: Vice Chair of Diversity and Inclusion, elected 12/1."
   },
   {
    "d": "CA-38",
@@ -586,12 +602,16 @@
      "lvl": "C",
      "why": "Named among the 40 members-elect admitted to the coalition on 11/11 (New Democrat Coalition release, newdemocratcoalition.house.gov). Earlier basis: NewDem Action Fund endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "C",
+     "was": "I",
+     "why": "Elected the caucus's Freshman Representative on 12/1 (America's Voice, 12/2; WATD Congressional Bulletin). Earlier basis: inferred from background"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
-   "note": "Age 31."
+   "ident": [],
+   "note": "Age 31. Holds a Hispanic Caucus leadership post: Freshman Representative, elected 12/1."
   },
   {
    "d": "CT-1",
@@ -1028,11 +1048,14 @@
      "c": "Congressional Labor Caucus",
      "lvl": "M",
      "why": "Reported as planning to join, along with the Progressive Caucus (Chicago Sun-Times, 11/09)."
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named her among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
+   "ident": [],
    "note": "Not related to her predecessor, Chuy García (D)."
   },
   {
@@ -1444,7 +1467,7 @@
     }
    ],
    "ident": [],
-   "note": "Age 32. A protégé of Steny Hoyer (D), his predecessor."
+   "note": "Age 32. A protégé of Steny Hoyer (D), his predecessor. Chosen as the New Democrat Coalition's Freshman Leadership Representative on 12/3 (New Democrat Coalition)."
   },
   {
    "d": "MA-6",
@@ -1630,7 +1653,7 @@
    },
    "n": "Jake Johnson",
    "p": "D",
-   "st": "Uncalled — leads",
+   "st": "Called",
    "seat": "Challenging incumbent Brad Finstad (R)",
    "pred": "Brad Finstad (R)",
    "leg": "",
@@ -1651,7 +1674,7 @@
     }
    ],
    "ident": [],
-   "note": "The State Canvassing Board certified results on 11/19 with Johnson ahead of Republican incumbent Brad Finstad by 324 votes (0.1%), and Finstad requested the publicly funded recount. The hand recount of nearly 326,000 ballots across 21 counties began 11/30 and is expected to finish by Friday, 12/4; the State Canvassing Board meets 12/8 to confirm the result (FOX 9; KSTP). Not called by AP."
+   "note": "AP called the race for Johnson on Thursday, 12/3, after the hand recount ended (AP via ABC News). The recount gave Johnson 163,154 to 162,837 for Republican incumbent Brad Finstad, a 317-vote margin, down from 324 in the certified count (KSTP). The State Canvassing Board meets Tuesday, 12/8, to rule on 152 challenged ballots, 103 of them challenged by Finstad's campaign, and to certify the result. As of 12/4, Finstad had not conceded and no court contest had been reported (CBNC)."
   },
   {
    "d": "MN-2",
@@ -1794,11 +1817,14 @@
      "lvl": "C",
      "why": "Named among the 40 members-elect admitted to the coalition on 11/11 (New Democrat Coalition release, newdemocratcoalition.house.gov). Earlier basis: NewDem Action Fund endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named her among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
+   "ident": [],
    "note": "First Latina and first Democratic woman elected to the House from Nebraska."
   },
   {
@@ -1823,11 +1849,14 @@
      "lvl": "C",
      "why": "Named among the 40 members-elect admitted to the coalition on 11/11 (New Democrat Coalition release, newdemocratcoalition.house.gov). Earlier basis: NewDem Action Fund endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named her among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
+   "ident": [],
    "note": "Former Assembly majority leader; first Democrat ever in NV-2."
   },
   {
@@ -2214,6 +2243,11 @@
      "c": "Blue Dog Coalition",
      "lvl": "M",
      "why": "Economic-populist, pro-labor veteran; fits neither NewDem nor CPC cleanly"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "M",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, names him among its 2026 winners (11/9 and 11/17 releases, boldpac.com), but not among the \"Members-elect\" at its 11/17 event"
     }
    ],
    "ident": [
@@ -2915,11 +2949,14 @@
      "lvl": "C",
      "why": "Named in Blue Dog Action's \"full class\" of 14 freshmen (Blue Dog Bark newsletter, 11/17). Blue Dog Action is the coalition's political arm. Earlier basis: Blue Dog PAC endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named him among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
-   "ident": [
-    "Congressional Hispanic Caucus"
-   ],
+   "ident": [],
    "note": ""
   },
   {
@@ -3165,10 +3202,14 @@
      "lvl": "C",
      "why": "Named in Blue Dog Action's \"full class\" of 14 freshmen (Blue Dog Bark newsletter, 11/17). Blue Dog Action is the coalition's political arm. Earlier basis: Blue Dog PAC endorsed",
      "was": "H"
+    },
+    {
+     "c": "Congressional Hispanic Caucus",
+     "lvl": "H",
+     "why": "CHC BOLD PAC, the caucus's campaign arm, named him among the \"Members-elect\" at its 11/17 welcome event (boldpac.com); not a caucus roster"
     }
    ],
    "ident": [
-    "Congressional Hispanic Caucus",
     "Law Enforcement Caucus"
    ],
    "note": ""
