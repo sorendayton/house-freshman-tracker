@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "120th House Freshman Tracker",
-  "status_as_of": "2026-12-19",
+  "status_as_of": "2026-12-21",
   "maintainer": "Soren Dayton, Foundation for American Innovation",
   "contact": "soren@thefai.org",
   "url": "https://sorendayton.github.io/house-freshman-tracker/",
@@ -9,6 +9,10 @@
   "row_count": 116
  },
  "changelog": [
+  {
+   "d": "2026-12-21",
+   "t": "Weekly caucus update (all Democrats unless noted). The Progressive Caucus elected its leaders on 12/15, and two freshmen won posts, so their tags move from High to Confirmed: Lander (NY-10), Deputy Chair for Policy, and Rabb (PA-3), a Vice Chair. Casar was re-elected chair; Mejia (NJ-11) becomes Deputy Chair and Whip, replacing Chuy García, and Omar leaves as Deputy Chair. WRNJ Radio reports Gottheimer (D) and Joyce (R) will co-chair the Problem Solvers Caucus; not yet confirmed by the caucus. No other tags changed."
+  },
   {
    "d": "2026-12-19",
    "t": "Cleanup now that every race is decided. Certification notes updated: California certified 12/11 (CA-4), Colorado 11/27 (CO-4), and North Carolina's State Board release confirms NC-3 and NC-5 certified on 11/24. Tennessee (TN-4) and Louisiana (LA-5, LA-6) certification is still unconfirmed. The RG2 survivor count is now 26, including one nonvoting delegate. Stale wording removed from the CA-11 and FL-7 rows and from the method section. No caucus predictions changed."
@@ -2023,12 +2027,13 @@
    "cau": [
     {
      "c": "Congressional Progressive Caucus",
-     "lvl": "H",
-     "why": "Self-identified progressive; Working Families line"
+     "lvl": "C",
+     "why": "Elected the caucus's Deputy Chair for Policy on 12/15 (CPC release, progressives.house.gov, \"Congressional Progressive Caucus Elects New Leaders\"). Earlier basis: self-identified progressive; Working Families line",
+     "was": "H"
     }
    ],
    "ident": [],
-   "note": ""
+   "note": "Elected Progressive Caucus Deputy Chair for Policy on 12/15."
   },
   {
    "d": "NY-12",
@@ -2519,8 +2524,9 @@
    "cau": [
     {
      "c": "Congressional Progressive Caucus",
-     "lvl": "H",
-     "why": "DSA member; CPC PAC and Justice Democrats endorsed. The Center Square (11/18) reports he will join, citing no source"
+     "lvl": "C",
+     "why": "Elected a Vice Chair of the caucus on 12/15 (CPC release, progressives.house.gov, \"Congressional Progressive Caucus Elects New Leaders\"). Earlier basis: DSA member; CPC PAC and Justice Democrats endorsed; The Center Square (11/18) reported he would join, citing no source",
+     "was": "H"
     },
     {
      "c": "Congressional Black Caucus",
@@ -2530,7 +2536,7 @@
     }
    ],
    "ident": [],
-   "note": "One of seven freshmen who voted no when the Democratic Caucus voted internally on 11/18 to nominate Hakeem Jeffries (D) for Speaker; Jeffries won 251 to 11 (Bloomberg Government)."
+   "note": "One of seven freshmen who voted no when the Democratic Caucus voted internally on 11/18 to nominate Hakeem Jeffries (D) for Speaker; Jeffries won 251 to 11 (Bloomberg Government). Elected a Progressive Caucus Vice Chair on 12/15."
   },
   {
    "d": "PA-7",
